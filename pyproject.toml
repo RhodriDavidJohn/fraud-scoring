@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "ML Engineering Learning Project"
 readme = "README.md"
 authors = [
-    { name = "=", email = "=" }
+    { name = "Rhodri Davies", email = "rhodridavies.analytics@gmail.com" }
 ]
 requires-python = ">=3.11"
 dependencies = [
@@ -15,7 +15,7 @@ dependencies = [
 ]
 
 [project.scripts]
-fraud-scoring = "fraud:main"
+fraud-scoring = "fraud_scoring:main"
 
 [tool.ruff]
 output-format = "full"
@@ -31,6 +31,7 @@ build-backend = "uv_build"
 
 [dependency-groups]
 dev = [
+    "ipykernel>=7.4.0",
     "pytest>=9.2.0",
     "ruff>=0.17.7",
 ]
