@@ -14,9 +14,6 @@ dependencies = [
     "scikit-learn>=1.9.1",
 ]
 
-[project.scripts]
-fraud-scoring = "fraud_scoring:main"
-
 [tool.ruff]
 output-format = "full"
 show-fixes = true

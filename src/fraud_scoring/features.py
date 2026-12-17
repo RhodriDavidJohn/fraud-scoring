@@ -9,8 +9,9 @@ FEATURES = [
     "sender_prev_txns",
     "type",
     "is_transfer",
-    "is_cash_out"
+    "is_cash_out",
 ]
+
 
 def build_features(df: pl.LazyFrame) -> pl.LazyFrame:
     """Build model features from raw PaySim-style transactions."""
